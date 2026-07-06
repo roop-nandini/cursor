@@ -1,0 +1,11 @@
+:root {
+  color-scheme: dark;
+}
+
+/* Project-specific overrides on top of the reveal.js theme. */
+.reveal kbd {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 4px;
+  padding: 0.05em 0.4em;
+  font-size: 0.85em;
+}
